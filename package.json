@@ -50,8 +50,9 @@
     "typescript": "^6"
   },
   "overrides": {
-    "glob": "^13.0.6",
-    "postcss-selector-parser": ">=7.1.6"
+    "glob": "^14.0.6",
+    "postcss-selector-parser": ">=7.1.6",
+    "minimatch": "^11.0.10"
   },
   "packageManager": "npm@11.19.1",
   "allowScripts": {
