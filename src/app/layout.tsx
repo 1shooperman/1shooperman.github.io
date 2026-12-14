@@ -57,10 +57,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-gray-100 text-gray-900">
         <header className="relative h-32 overflow-hidden">
           <Image
-            src="/assets/sunrise.png"
+            src="/assets/summit.jpeg"
             alt=""
             fill
-            className="object-cover z-0"
+            className="object-cover object-[75%_50%] z-0"
             priority
           />
           <div className="absolute inset-0 bg-gray-900/70 z-10">
@@ -76,28 +76,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 />
                 <span className="text-4xl font-bold text-gray-100 hidden md:inline">Brandon Shoop</span>
               </Link>
-              <div className="flex items-center gap-3">
-                <a
-                  href="https://aglflorida.com/products"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-gray-100 text-gray-900 font-medium rounded-md hover:bg-gray-200 transition"
-                  aria-label="Services (opens in new tab)"
-                >
-                  <i className="fa fa-briefcase" aria-hidden="true"></i>
-                  <span className="hidden md:inline">Services</span>
-                </a>
-                <a
-                  href="https://github.com/1shooperman"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-gray-100 text-gray-900 font-medium rounded-md hover:bg-gray-200 transition"
-                  aria-label="GitHub (opens in new tab)"
-                >
-                  <i className="fab fa-github" aria-hidden="true"></i>
-                  <span className="hidden md:inline">GitHub</span>
-                </a>
-              </div>
             </div>
           </div>
         </header>
