@@ -194,6 +194,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     </Link>
                   </li>
                   <li>
+                    <Link href="/contact" className="hover:text-white transition">
+                      Contact
+                    </Link>
+                  </li>
+                  <li>
                     <a
                       href="https://aglflorida.com/security"
                       target="_blank"
